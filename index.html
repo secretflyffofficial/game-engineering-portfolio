@@ -126,7 +126,7 @@
             <label for="security-sample">Sample event
               <select id="security-sample" name="sample"></select>
             </label>
-            <button type="submit">Run check</button>
+            <button type="submit">Run event</button>
           </form>
           <div class="demo-grid">
             <div class="demo-sample">
@@ -137,11 +137,32 @@
                 <div><dt>Gate state</dt><dd>Closed</dd></div>
               </dl>
             </div>
-            <div class="demo-result" role="status">
-              <h4>Outcome</h4>
-              <strong id="security-result" data-tone="review">Rejected</strong>
-              <p id="security-explanation">The server keeps the player at the harbor and records the rejected move.</p>
-            </div>
+            <section class="demo-log-panel" aria-labelledby="security-log-heading">
+              <header class="demo-log-header">
+                <h4 id="security-log-heading">Server event log</h4>
+                <span class="demo-log-state" id="security-log-state" data-state="example">Example</span>
+              </header>
+              <p class="demo-log-empty" id="security-log-empty" hidden>Run the event to see each check and its outcome.</p>
+              <ol class="demo-log" id="security-log">
+                <li class="demo-step" data-tone="neutral">
+                  <div class="demo-step-header"><strong>Movement request received</strong><span class="demo-step-badge">Received</span></div>
+                  <p>The player requests a move from the harbor.</p>
+                </li>
+                <li class="demo-step" data-tone="blocked">
+                  <div class="demo-step-header"><strong>Gate state checked</strong><span class="demo-step-badge">Failed</span></div>
+                  <p>The world state marks this route as closed.</p>
+                </li>
+                <li class="demo-step" data-tone="blocked">
+                  <div class="demo-step-header"><strong>Movement rejected</strong><span class="demo-step-badge">Blocked</span></div>
+                  <p>The player stays at the harbor because the gate is closed.</p>
+                </li>
+                <li class="demo-step" data-tone="neutral">
+                  <div class="demo-step-header"><strong>Decision recorded</strong><span class="demo-step-badge">Logged</span></div>
+                  <p>The audit entry records the closed gate as the reason.</p>
+                </li>
+              </ol>
+              <span class="demo-screen-reader" id="security-announcement" role="status"></span>
+            </section>
           </div>
         </div>
       </div>
