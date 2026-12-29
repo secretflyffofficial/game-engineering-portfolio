@@ -109,9 +109,40 @@
         <h2 id="security-heading">Defensive security</h2>
         <div>
           <p>I consider how multiplayer systems could be abused so I can strengthen access controls, validate client requests on the server, and identify suspicious behavior in logs.</p>
-          <ul class="tags" aria-label="Security topics">
-            <li>Server-side validation</li><li>Access control</li><li>Audit logging</li>
-          </ul>
+        </div>
+        <div class="security-demo" aria-labelledby="demo-heading">
+          <header class="demo-header">
+            <h3 id="demo-heading">Multiplayer security lab</h3>
+            <span>Simulated events</span>
+          </header>
+          <form class="demo-controls" id="security-controls" hidden>
+            <label for="security-scenario">Control
+              <select id="security-scenario" name="scenario">
+                <option value="movement">Server-side validation</option>
+                <option value="moderation">Access control</option>
+                <option value="audit">Audit review</option>
+              </select>
+            </label>
+            <label for="security-sample">Sample event
+              <select id="security-sample" name="sample"></select>
+            </label>
+            <button type="submit">Run check</button>
+          </form>
+          <div class="demo-grid">
+            <div class="demo-sample">
+              <h4>Event details</h4>
+              <dl id="security-event">
+                <div><dt>From</dt><dd>Harbor</dd></div>
+                <div><dt>Destination</dt><dd>Closed gate</dd></div>
+                <div><dt>Gate state</dt><dd>Closed</dd></div>
+              </dl>
+            </div>
+            <div class="demo-result" role="status">
+              <h4>Outcome</h4>
+              <strong id="security-result" data-tone="review">Rejected</strong>
+              <p id="security-explanation">The server keeps the player at the harbor and records the rejected move.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -128,5 +159,6 @@
     </section>
   </main>
   <footer class="footer"><div class="wrap"><span>Game Engineering Portfolio</span><a href="#">Back to top</a></div></footer>
+  <script src="security.js" defer></script>
 </body>
 </html>
