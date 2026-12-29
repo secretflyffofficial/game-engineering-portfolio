@@ -56,7 +56,8 @@ details p { margin-top: .48rem; }
 .captures { padding-block: clamp(2.7rem, 5.5vw, 4.5rem); }
 .capture-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.45rem; }
 .capture { overflow: hidden; border-radius: .55rem; border: 1px solid var(--line); background: var(--panel); }
-.capture img { width: 100%; aspect-ratio: 1.9; object-fit: cover; }
+.capture-frame { overflow: hidden; aspect-ratio: 2.14; }
+.capture-frame img { width: 100%; height: 100%; object-fit: cover; }
 .capture figcaption { padding: .75rem .86rem; color: var(--text); font-size: .95rem; }
 .security { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #1a1d25; }
 .security-inner { display: grid; grid-template-columns: .72fr 1.28fr; align-items: baseline; gap: 1.15rem 4rem; padding-block: clamp(2.5rem, 5.5vw, 4rem); }
