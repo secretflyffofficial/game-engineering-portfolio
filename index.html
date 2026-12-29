@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Developer portfolio covering MMORPG gameplay, networking, graphics, asset compatibility, and defensive security.">
-  <meta name="theme-color" content="#212121">
+  <meta name="description" content="Developer portfolio covering browser MMORPG prototypes, playtests, gameplay networking, graphics, and defensive security.">
+  <meta name="theme-color" content="#1b1d26">
   <title>Game Engineering Portfolio</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -15,8 +15,8 @@
     <div class="wrap header-inner">
       <a class="brand" href="#" aria-label="Game Engineering home"><span class="brand-icon" aria-hidden="true">&gt;_</span> Game Engineering</a>
       <nav aria-label="Main navigation">
-        <a href="#work">MMORPGs</a>
-        <a href="#captures">Captures</a>
+        <a href="#work">Work</a>
+        <a href="#captures">Gallery</a>
         <a href="#security">Security</a>
         <a href="#about">About</a>
       </nav>
@@ -25,10 +25,13 @@
   <main id="main">
     <section class="hero wrap" aria-labelledby="introduction">
       <div class="hero-body">
-        <p class="eyebrow">Developer portfolio</p>
-        <h1 id="introduction">Building MMORPGs <em>for the web.</em></h1>
-        <p class="intro">I work on the gameplay, networking, and assets that bring persistent online worlds to the browser.</p>
-        <a class="button" href="#work">Explore MMORPG development</a>
+        <p class="eyebrow">Browser MMORPG engineering</p>
+        <h1 id="introduction">Build a playable MMO <em>for the web.</em></h1>
+        <p class="intro">Have an idea, an AI-assisted prototype, or a legacy client? I can help you turn it into a world players can explore together in the browser.</p>
+        <div class="hero-actions">
+          <a class="button" href="#project-brief">Discuss your project</a>
+          <a class="button button-secondary" href="#work">Watch gameplay</a>
+        </div>
       </div>
       <figure class="hero-art">
         <img src="night-effects.webp" alt="A player beside a winged creature surrounded by blue and violet effects at night" width="851" height="490" fetchpriority="high">
@@ -39,23 +42,22 @@
     <section class="work" id="work" aria-labelledby="selected-work">
       <div class="wrap">
         <div class="section-heading">
-          <h2 id="selected-work">MMORPG development</h2>
-          <p>From player input and server state to the worlds players see.</p>
+          <div>
+            <p class="eyebrow">MMORPG development</p>
+            <h2 id="selected-work">What happens when players join?</h2>
+          </div>
+          <p>AI can help get a prototype on screen. A playtest shows whether movement feels right, players stay in sync, and the world renders as intended.</p>
         </div>
         <div class="projects">
           <article class="project">
-            <div class="project-visual movement" aria-hidden="true">
-              <svg viewBox="0 0 560 180" focusable="false">
-                <path class="map-grid" d="M0 22h560M0 53h560M0 84h560M0 115h560M0 146h560M30 0v180M70 0v180M110 0v180M150 0v180M190 0v180M230 0v180M270 0v180M310 0v180M350 0v180M390 0v180M430 0v180M470 0v180M510 0v180M550 0v180"/>
-                <path class="map-terrain" d="M-6 130 45 80l49 2 54-53 45 13 50-28 50 39 39-4 37 41 41-9 47 53 53-8 52 34v20H-6zM0 151l49-40 63 4 45-41 32 6 56-27 34 28 49 7 31 33 49-6 36 39 61-2 55 24M8 176l49-37 67 7 39-38 38 4 49-22 25 26 42 5 49 27 46-6 30 27"/>
-                <path class="map-line" d="m94 139 72-22 72 14 53-46 75 5 67-45"/>
-                <circle class="map-point" cx="94" cy="139" r="5"/><circle class="map-point" cx="238" cy="131" r="4"/><circle class="map-point" cx="366" cy="90" r="4"/><circle class="map-point map-end" cx="433" cy="45" r="8"/>
-              </svg>
-              <span>Movement &amp; world traversal</span>
-            </div>
+            <video controls playsinline preload="none" poster="combat-movement.webp" aria-labelledby="movement-heading" aria-describedby="movement-note">
+              <source src="combat-movement.mp4" type="video/mp4">
+              <a href="combat-movement.mp4">Download the combat movement clip</a>
+            </video>
             <div class="project-content">
-              <h3>Gameplay and networking</h3>
-              <p>Build responsive movement and world interactions while keeping browser and server state in sync.</p>
+              <h3 id="movement-heading">Gameplay and networking</h3>
+              <p id="movement-note" class="clip-note">Gameplay clip · Combat movement and ability feedback</p>
+              <p>Make movement feel responsive and keep players in sync as they cross the world.</p>
               <ul class="tags" aria-label="Project topics"><li>Movement prediction</li><li>State sync</li></ul>
               <details>
                 <summary>How I approach it</summary>
@@ -64,17 +66,14 @@
             </div>
           </article>
           <article class="project">
-            <div class="project-visual assets" aria-hidden="true">
-              <svg viewBox="0 0 560 180" focusable="false">
-                <path class="mesh-grid" d="M52 152l228-34 228 34m-402 10 174-28 174 28m-288 7 114-21 114 21m-114-51v60M222 127l-60 48m176-48 60 48M165 135l-96 42m326-42 96 42"/>
-                <path class="mesh" d="m280 17 75 44 7 68-82 45-82-45 7-68 75-44v73l-82 39 7-68 75 29 75-29 7 68-82-39v84m-75-113 38 41 37-85 37 85 38-41m-157 68 45-27 37 72 37-72 45 27"/>
-                <circle class="mesh-point" cx="280" cy="17" r="4"/><circle class="mesh-point" cx="205" cy="61" r="4"/><circle class="mesh-point" cx="355" cy="61" r="4"/><circle class="mesh-point" cx="280" cy="90" r="5"/><circle class="mesh-point" cx="198" cy="129" r="4"/><circle class="mesh-point" cx="362" cy="129" r="4"/>
-              </svg>
-              <span>Legacy asset compatibility</span>
-            </div>
+            <video controls playsinline preload="none" poster="spell-effects.webp" aria-labelledby="effects-heading" aria-describedby="effects-note">
+              <source src="spell-effects.mp4" type="video/mp4">
+              <a href="spell-effects.mp4">Download the spell effects clip</a>
+            </video>
             <div class="project-content">
-              <h3>Graphics and asset compatibility</h3>
-              <p>Make legacy maps, character models, and textures usable in a browser rendering pipeline.</p>
+              <h3 id="effects-heading">Graphics and asset compatibility</h3>
+              <p id="effects-note" class="clip-note">Gameplay clip · Spell effects in a wooded area</p>
+              <p>Bring existing maps, character models, textures, and effects into a browser rendering pipeline.</p>
               <ul class="tags" aria-label="Project topics"><li>World rendering</li><li>Asset formats</li></ul>
               <details>
                 <summary>How I approach it</summary>
@@ -178,8 +177,41 @@
         <p>I put extra attention into the details players notice first, from movement and avatar rendering to the way they interact with the world.</p>
       </div>
     </section>
+    <section class="brief wrap" id="project-brief" aria-labelledby="brief-heading">
+      <div class="brief-intro">
+        <p class="eyebrow">Project brief</p>
+        <h2 id="brief-heading">Plan your first playtest</h2>
+        <p>Start with where your project stands and one thing you want players to be able to do. Bring the brief to Discord so we can talk through it.</p>
+        <a class="button" href="https://discord.gg/uAeJG9yh9t">Discuss on Discord</a>
+      </div>
+      <form class="brief-form" id="brief-form" hidden>
+        <label for="brief-stage">Where are you starting?
+          <select id="brief-stage" name="stage">
+            <option>Just an idea</option>
+            <option>A playable prototype</option>
+            <option>An existing client or server</option>
+          </select>
+        </label>
+        <label for="brief-goal">What should players be able to do?
+          <textarea id="brief-goal" name="goal" rows="3" maxlength="500" required placeholder="Two players can enter the same map and see each other move."></textarea>
+        </label>
+        <label for="brief-blocker"><span class="brief-label">What’s getting in the way? <small>(optional)</small></span>
+          <textarea id="brief-blocker" name="blocker" rows="2" maxlength="500"></textarea>
+        </label>
+        <button class="button" type="submit">Generate brief</button>
+        <div class="brief-output" id="brief-output" hidden>
+          <label for="brief-text">Your project brief
+            <textarea id="brief-text" rows="7" readonly></textarea>
+          </label>
+          <button class="button button-secondary" id="brief-copy" type="button">Copy brief</button>
+          <p id="brief-status" class="brief-status" role="status"></p>
+        </div>
+      </form>
+      <noscript><p>For your brief, write down where your project stands, what players should be able to do, and what’s getting in the way.</p></noscript>
+    </section>
   </main>
   <footer class="footer"><div class="wrap"><span>Game Engineering Portfolio</span><a href="#">Back to top</a></div></footer>
   <script src="security.js" defer></script>
+  <script src="brief.js" defer></script>
 </body>
 </html>
